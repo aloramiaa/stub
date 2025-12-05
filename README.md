@@ -1,0 +1,2 @@
+# stub
+Trash repo
